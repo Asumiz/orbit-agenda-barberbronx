@@ -11,18 +11,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c0e; --bg2:#121215; --panel:#19191e; --panel2:#22222a;
-    --line:#2e2e38; --line2:#42424f;
-    --cream:#f5f1ea; --muted:#b9b3a8; --faint:#8b877f;
-    --brass:#e85420; --brass2:#ff7a3c; --brass-ink:#1c0a03;
-    --red:#c22e2e; --green:#3f9e63; --wa:#075e54; --wa2:#128c7e; --wa-bg:#0b141a; --wa-bubble:#005c4b; --wa-in:#1f2c34;
+    --bg:#071a14; --bg2:#0a241c; --panel:#102e24; --panel2:#173a2d;
+    --line:#23473a; --line2:#35604e;
+    --cream:#f5efe2; --muted:#c4bda9; --faint:#97a08f;
+    --brass:#c1272d; --brass2:#e8b04b; --brass-ink:#ffffff;
+    --red:#c1272d; --green:#3f9e63; --wa:#075e54; --wa2:#128c7e; --wa-bg:#0b141a; --wa-bubble:#005c4b; --wa-in:#1f2c34;
     --radius:16px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:
-      radial-gradient(900px 500px at 85% -10%, rgba(232,84,32,.10), transparent 60%),
+      radial-gradient(900px 500px at 85% -10%, rgba(193,39,45,.10), transparent 60%),
       radial-gradient(700px 500px at -10% 110%, rgba(194,46,46,.10), transparent 60%),
       var(--bg);
     color:var(--cream); font-family:"Archivo",system-ui,sans-serif;
@@ -36,7 +36,7 @@
   .shell{max-width:1080px;margin:0 auto;padding:18px 16px 8px}
   .topbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
   .brand{display:flex;gap:12px;align-items:center;min-width:0}
-  .brand .mark{width:46px;height:46px;flex:0 0 auto;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;background:#121215}
+  .brand .mark{width:46px;height:46px;flex:0 0 auto;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;background:#0a241c}
   .brand h1{font-family:"Anton",sans-serif;font-weight:400;font-size:30px;letter-spacing:1.2px;margin:0;line-height:1}
   .brand h1 span{color:var(--brass2)}
   .brand p{margin:3px 0 0;color:var(--muted);font-size:12.5px;letter-spacing:.4px}
@@ -70,7 +70,7 @@
   .scroll::-webkit-scrollbar{width:0}
 
   .shop-head{text-align:center;padding:8px 0 4px}
-  .shop-head .mark{width:74px;height:74px;margin:0 auto;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#2b1a12,#121215)}
+  .shop-head .mark{width:74px;height:74px;margin:0 auto;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#123528,#0a241c)}
   .shop-head h2{font-family:"Anton",sans-serif;font-weight:400;font-size:44px;letter-spacing:1.2px;margin:12px 0 0;line-height:1}
   .shop-head h2 span{color:var(--brass2)}
   .shop-head .sub{color:var(--muted);font-size:13px;margin-top:5px}
@@ -86,7 +86,7 @@
 
   .svc{display:flex;gap:14px;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:10px;color:var(--cream);align-items:center;min-height:44px}
   .svc:hover{border-color:var(--line2)}
-  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(232,84,32,.12),rgba(232,84,32,.04))}
+  .svc.sel{border-color:var(--brass);background:linear-gradient(180deg,rgba(193,39,45,.12),rgba(193,39,45,.04))}
   .svc .ic{width:46px;height:46px;flex:0 0 auto;border-radius:12px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;color:var(--brass2)}
   .svc .grow{flex:1;min-width:0}
   .svc .name{font-weight:800;font-size:16px}
@@ -100,17 +100,17 @@
   .barber{border:1.5px solid var(--line);background:var(--panel);color:var(--cream);border-radius:12px;padding:12px;text-align:left;min-height:58px}
   .barber b{display:block;font-size:14.5px}
   .barber span{display:block;color:var(--muted);font-size:12px;margin-top:2px;line-height:1.4}
-  .barber.sel{border-color:var(--brass);background:rgba(232,84,32,.14)}
+  .barber.sel{border-color:var(--brass);background:rgba(193,39,45,.14)}
   .barber.sel b{color:var(--brass2)}
   .badges{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:10px}
   .badges span{border:1px solid var(--line2);border-radius:999px;padding:3px 10px;font-size:11.5px;color:var(--muted);font-weight:700}
-  .badges span.hot{border-color:rgba(232,84,32,.55);color:var(--brass2)}
+  .badges span.hot{border-color:rgba(193,39,45,.55);color:var(--brass2)}
 
   .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:16px}
   .day{border:1.5px solid var(--line);background:var(--panel);color:var(--cream);border-radius:12px;padding:9px 2px 8px;text-align:center;min-height:58px}
   .day small{display:block;color:var(--faint);font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
   .day b{display:block;font-size:17px;margin-top:2px}
-  .day.sel{border-color:var(--brass);background:rgba(232,84,32,.14)}
+  .day.sel{border-color:var(--brass);background:rgba(193,39,45,.14)}
   .day.sel small{color:var(--brass2)}
   .day:disabled{opacity:.38;cursor:not-allowed}
   .day .closed{display:block;font-size:9px;color:var(--faint);margin-top:1px}
@@ -171,7 +171,7 @@
   .oday small{display:block;color:var(--faint);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
   .oday b{display:block;font-size:15px;margin-top:2px}
   .oday em{display:block;font-style:normal;color:var(--brass2);font-size:11.5px;margin-top:2px}
-  .oday.sel{border-color:var(--brass);background:rgba(232,84,32,.13)}
+  .oday.sel{border-color:var(--brass);background:rgba(193,39,45,.13)}
   .oday:disabled{opacity:.38;cursor:not-allowed}
 
   .agenda{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -189,10 +189,10 @@
   .row-item.blocked{background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(255,255,255,.022) 12px 24px)}
   .row-item.blocked .who{color:var(--muted)}
   .row-item.is-new{animation:flash 2.2s ease}
-  @keyframes flash{0%,60%{background:rgba(232,84,32,.20)}100%{background:transparent}}
+  @keyframes flash{0%,60%{background:rgba(193,39,45,.20)}100%{background:transparent}}
   .chip{font-size:10.5px;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px;text-transform:uppercase}
   .chip.ok{background:rgba(63,158,99,.18);color:#5fc98a;border:1px solid rgba(63,158,99,.45)}
-  .chip.wait{background:rgba(232,84,32,.14);color:var(--brass2);border:1px solid rgba(232,84,32,.45)}
+  .chip.wait{background:rgba(193,39,45,.14);color:var(--brass2);border:1px solid rgba(193,39,45,.45)}
   .chip.done{background:var(--panel2);color:var(--muted);border:1px solid var(--line2)}
   .chip.bad{background:rgba(179,64,46,.16);color:#e88a76;border:1px solid rgba(179,64,46,.5)}
   .chip.src{background:transparent;color:var(--faint);border:1px solid var(--line);text-transform:none;letter-spacing:0;font-weight:600}
@@ -221,7 +221,7 @@
   .dash-note b{color:var(--muted)}
   .dash-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
   .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-  .kpi.hero{border-color:rgba(232,84,32,.55);background:linear-gradient(180deg,rgba(232,84,32,.13),rgba(232,84,32,.03))}
+  .kpi.hero{border-color:rgba(193,39,45,.55);background:linear-gradient(180deg,rgba(193,39,45,.13),rgba(193,39,45,.03))}
   .kpi .lbl{color:var(--muted);font-size:12.5px;font-weight:700}
   .kpi b{display:block;font-size:26px;line-height:1.1;margin-top:5px}
   .kpi.hero b{color:var(--brass2);font-size:29px}
@@ -235,7 +235,7 @@
   .chart{display:flex;align-items:flex-end;gap:10px;height:190px}
   .chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
   .chart .val{font-size:12.5px;font-weight:800;color:var(--cream);white-space:nowrap;margin-bottom:6px}
-  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#9a3a16,#5e2410);border:1px solid rgba(232,84,32,.35);border-bottom:0;min-height:6px}
+  .chart .bar{width:100%;max-width:58px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#7d1a20,#5e2410);border:1px solid rgba(193,39,45,.35);border-bottom:0;min-height:6px}
   .chart .col.best .bar{background:linear-gradient(180deg,var(--brass2),var(--brass));border-color:var(--brass2)}
   .chart .col.best .val{color:var(--brass2)}
   .chart .col.today .bar{outline:2px solid rgba(245,241,234,.55);outline-offset:2px}
@@ -251,7 +251,7 @@
   .svc-row .top b{font-weight:800}
   .svc-row .top span{color:var(--muted);font-size:13px;text-align:right}
   .svc-track{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}
-  .svc-fill{height:100%;border-radius:5px;background:#9a3a16}
+  .svc-fill{height:100%;border-radius:5px;background:#7d1a20}
   .svc-row.best .svc-fill{background:linear-gradient(90deg,var(--brass),var(--brass2))}
   .svc-row.best .top b{color:var(--brass2)}
   .cmp-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
@@ -279,7 +279,7 @@
   /* ---------- whatsapp ---------- */
   .wa-screen{background:var(--wa-bg);display:flex;flex-direction:column;min-height:640px;max-height:820px;border-radius:34px;overflow:hidden}
   .wa-head{background:#1f2c34;padding:12px 14px;display:flex;align-items:center;gap:11px}
-  .wa-head .avatar{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#2b1a12,#121215);border:1.5px solid var(--brass);display:grid;place-items:center;flex:0 0 auto}
+  .wa-head .avatar{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#123528,#0a241c);border:1.5px solid var(--brass);display:grid;place-items:center;flex:0 0 auto}
   .wa-head .who{flex:1;min-width:0}
   .wa-head .who b{display:block;font-size:16px;color:#e9edef;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .wa-head .who span{font-size:12.5px;color:#8696a0}
@@ -332,6 +332,20 @@
     .row-item .time{flex-basis:50px;font-size:15px}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* fotos reais do estabelecimento */
+  .brand .mark,.shop-head .mark{overflow:hidden;padding:0}
+  .brand .mark img,.shop-head .mark img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+  .shop-cover{margin:2px 0 14px;border-radius:18px;overflow:hidden;border:1px solid var(--line2)}
+  .shop-cover img{width:100%;height:190px;object-fit:cover;display:block}
+  .galeria{margin:16px 0 2px;text-align:left}
+  .galeria h3{font-size:12.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  .galeria .faixa{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  .galeria .faixa::-webkit-scrollbar{display:none}
+  .galeria figure{margin:0;flex:0 0 31%}
+  .galeria img{width:100%;height:104px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+  .galeria figcaption{font-size:11px;color:var(--faint);margin-top:4px;line-height:1.35}
+  .fotos-nota{font-size:11px;color:var(--faint);margin-top:6px}
 </style>
 </head>
 <body>
@@ -339,9 +353,7 @@
 <div class="shell">
   <div class="topbar">
     <div class="brand">
-      <div class="mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff7a3c" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5"/></svg>
-      </div>
+      <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Barbearia BarberBronx no Instagram @barbearia.barberbronx"></div>
       <div>
         <h1>BARBER<span>BRONX</span></h1>
         <p>Protótipo Orbit Agenda · @barbearia.barberbronx · Jardim Belval, Barueri · desde 2012</p>
@@ -370,19 +382,19 @@
           </div>
           <div class="scroll" id="client-scroll">
 
+            <div class="shop-cover"><img src="assets/capa.jpg" alt="Interior real da Barbearia BarberBronx"></div>
             <div class="shop-head">
-              <div class="mark" aria-hidden="true">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ff7a3c" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5"/></svg>
-              </div>
+              <div class="mark" aria-hidden="true"><img src="assets/perfil.jpg" alt="Foto de perfil real de Barbearia BarberBronx no Instagram @barbearia.barberbronx"></div>
               <h2>BARBER<span>BRONX</span></h2>
               <div class="sub">Desde 2012 · Av. Itaqui, 460 — Jardim Belval, Barueri<br>@barbearia.barberbronx</div>
               <div class="hours">Seg a sex · 9h às 20h &nbsp;|&nbsp; Sáb · 9h às 18h<br>Dom · fechado</div>
               <div class="badges"><span class="hot">★ 5,0 · 109 avaliações</span><span>3 cadeiras</span><span>desde 2012</span></div>
             </div>
             <div class="rule" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="#e85420"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#c1272d"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
             </div>
 
+            <div class="galeria"><h3>Conheça a casa</h3><div class="faixa"><figure><img src="assets/galeria-1.jpg" alt="Fachada · desde 2012" loading="lazy"><figcaption>Fachada · desde 2012</figcaption></figure><figure><img src="assets/galeria-2.jpg" alt="Corte na casa" loading="lazy"><figcaption>Corte na casa</figcaption></figure><figure><img src="assets/galeria-3.jpg" alt="Cliente BarberBronx" loading="lazy"><figcaption>Cliente BarberBronx</figcaption></figure></div><div class="fotos-nota">Fotos reais do Instagram @barbearia.barberbronx.</div></div>
             <div class="steps" id="client-steps"><i class="on"></i><i></i><i></i></div>
 
             <!-- passo 1 -->
@@ -559,7 +571,7 @@
           <div class="notch"><i></i></div>
           <div class="wa-head">
             <div class="avatar" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff7a3c" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e8b04b" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 19M8.5 16.2 20 5"/></svg>
             </div>
             <div class="who"><b>Barbearia BarberBronx</b><span>online · conta comercial</span></div>
             <div class="icons" aria-hidden="true">
